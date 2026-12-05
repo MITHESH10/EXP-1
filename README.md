@@ -2,7 +2,7 @@
 
 | **Name:** | MITHESH K | **Reg. No.:** | 26011015 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | 260DJ084 |
+| **Date:** | 4/3/26 | **Batch / Section:** | 260DJ084 |
 
 ---
 
@@ -90,21 +90,15 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 | S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
+| Theoretical | 100 | 16.68 | 27.8 | 55.6 | 100.05 |
+| Practical | 100 | 16.7 | 27.8 | 55.5 | 100 |
 
 ### B. KCL – Current measurements
 
 | S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
-| 4 | | | | | | |
-| 5 | | | | | | |
+| Theoretical | 100 | 52.63 | -1.48 | 1.85 | 0.56 | 52.63 |
+| Practical | 100 | 52.6 | 1.58 | 1.05 | 0.53 | 52.6 |
 
 ## CALCULATIONS
 
@@ -114,7 +108,11 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-*[ Paste the KVL calculation screenshot here ]*
+<img width="1111" height="722" alt="WhatsApp Image 2026-12-05 at 19 38 23" src="https://github.com/user-attachments/assets/dfc08a26-46e6-4d69-ab77-f7dac6df5a52" />
+
+<img width="1600" height="891" alt="WhatsApp Image 2026-12-05 at 19 38 23 (2)" src="https://github.com/user-attachments/assets/a0ded67f-5c43-4337-afd4-425f4ab0f399" />
+
+
 
 **Figure 5:** KVL calculation
 
@@ -124,7 +122,10 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-*[ Paste the KCL calculation screenshot here ]*
+<img width="1515" height="1135" alt="WhatsApp Image 2026-12-05 at 19 38 23 (3)" src="https://github.com/user-attachments/assets/68652ba0-8b41-4d77-bae7-73647f7731f5" />
+
+<img width="1160" height="984" alt="WhatsApp Image 2026-12-05 at 19 38 23 (1)" src="https://github.com/user-attachments/assets/33780334-44a5-4273-8f6c-2662cf11493f" />
+
 
 **Figure 6:** KCL calculation
 
